@@ -1,0 +1,33 @@
+{
+  "ffmpeg": {
+    "docker_image": "ffmpeg-nvidia:latest",
+    "cuda_docker_image": "nvidia/cuda:12.2-devel-ubuntu22.04",
+    "container_name": "ffmpeg-gpu-encoder",
+    "gpu_ids": "0",
+    "cuda_version": "12.2"
+  },
+  "paths": {
+    "input_dir": "/home/user/videos/input",
+    "output_dir": "/home/user/videos/output",
+    "temp_dir": "/home/user/videos/temp",
+    "logs_dir": "/home/user/videos/logs"
+  },
+  "ffmpeg_settings": {
+    "video_codec": "h264_nvenc",
+    "preset": "fast",
+    "crf": 20,
+    "audio_codec": "aac",
+    "bitrate": "4000k",
+    "threads": 4
+  },
+  "docker_config": {
+    "privileged": false,
+    "network": "host",
+    "auto_remove": true,
+    "volumes": [
+      "/home/user/videos/input:/workspace/input",
+      "/home/user/videos/output:/workspace/output",
+      "/home/user/videos/temp:/workspace/temp"
+    ]
+  }
+}

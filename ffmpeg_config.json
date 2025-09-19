@@ -1,0 +1,33 @@
+{
+  "ffmpeg": {
+    "docker_image": "ffmpeg-nvidia",
+    "cuda_docker_image": "cuda-runtime",
+    "container_name": "ffmpeg-gpu",
+    "gpu_ids": "all",
+    "cuda_version": "12.2"
+  },
+  "paths": {
+    "input_dir": "./input",
+    "output_dir": "./output",
+    "temp_dir": "./temp",
+    "logs_dir": "./logs"
+  },
+  "ffmpeg_settings": {
+    "video_codec": "h264_nvenc",
+    "preset": "medium",
+    "crf": 23,
+    "audio_codec": "aac",
+    "bitrate": "2000k",
+    "threads": 0
+  },
+  "docker_config": {
+    "privileged": false,
+    "network": "host",
+    "auto_remove": true,
+    "volumes": [
+      "./input:/workspace/input",
+      "./output:/workspace/output",
+      "./temp:/workspace/temp"
+    ]
+  }
+}

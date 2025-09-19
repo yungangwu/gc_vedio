@@ -1,0 +1,161 @@
+{
+  "animations": [
+    {
+      "image_path": "/mnt/c/Users/Administrator/Desktop/剪辑/图片/考城皇/1_4.png",
+      "animation": {
+        "duration": 49.6094693877551,
+        "image_size": [
+          1920,
+          1080
+        ],
+        "start_keyframe": {
+          "time": 0.0,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "end_keyframe": {
+          "time": 49.6094693877551,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "animation_curve": {
+          "type": "linear",
+          "keyframe_points": [
+            {
+              "time": 0.0,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            },
+            {
+              "time": 49.6094693877551,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            }
+          ],
+          "duration": 49.6094693877551
+        },
+        "animation_type": "linear",
+        "description": "静态",
+        "start_time": 0.0,
+        "end_time": 49.6094693877551
+      }
+    },
+    {
+      "image_path": "/mnt/c/Users/Administrator/Desktop/剪辑/图片/考城皇/2_4.png",
+      "animation": {
+        "duration": 89.45069387755103,
+        "image_size": [
+          1920,
+          1080
+        ],
+        "start_keyframe": {
+          "time": 0.0,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "end_keyframe": {
+          "time": 89.45069387755103,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "animation_curve": {
+          "type": "linear",
+          "keyframe_points": [
+            {
+              "time": 0.0,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            },
+            {
+              "time": 89.45069387755103,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            }
+          ],
+          "duration": 89.45069387755103
+        },
+        "animation_type": "linear",
+        "description": "静态",
+        "start_time": 49.6094693877551,
+        "end_time": 139.06016326530613
+      }
+    },
+    {
+      "image_path": "/mnt/c/Users/Administrator/Desktop/剪辑/图片/考城皇/3_4.png",
+      "animation": {
+        "duration": 60.51183673469387,
+        "image_size": [
+          1920,
+          1080
+        ],
+        "start_keyframe": {
+          "time": 0.0,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "end_keyframe": {
+          "time": 60.51183673469387,
+          "position": [
+            0.0,
+            0.0
+          ],
+          "scale": 1.0
+        },
+        "animation_curve": {
+          "type": "linear",
+          "keyframe_points": [
+            {
+              "time": 0.0,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            },
+            {
+              "time": 60.51183673469387,
+              "position": [
+                0.0,
+                0.0
+              ],
+              "scale": 1.0
+            }
+          ],
+          "duration": 60.51183673469387
+        },
+        "animation_type": "linear",
+        "description": "静态",
+        "start_time": 139.06016326530613,
+        "end_time": 199.572
+      }
+    }
+  ],
+  "total_count": 3
+}
