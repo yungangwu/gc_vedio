@@ -712,7 +712,7 @@ class RunwareImageGenerator:
                 segment = segments[i]
                 segment_number = i + 1  # 显示给用户的段号（从1开始）
                 processed_count += 1
-                
+
                 self.print_progress(processed_count, total_to_process)
 
                 # 使用GPT处理文本
@@ -754,14 +754,14 @@ class RunwareImageGenerator:
         try:
             print(f"\n文件已分割成 {len(segments)} 个段落，请选择要处理的段落范围：")
             print("=" * 60)
-            
+
             # 显示所有段落的预览（每段显示前50个字符）
             for i, segment in enumerate(segments):
                 preview = segment[:50].replace('\n', ' ').strip()
                 if len(segment) > 50:
                     preview += "..."
                 print(f"第 {i+1:2d} 段: {preview}")
-            
+
             print("=" * 60)
             print("\n选择方式：")
             print("1. 输入单个段落编号（如：5 表示只处理第5段）")
@@ -769,18 +769,18 @@ class RunwareImageGenerator:
             print("3. 输入 '5+' 表示从第5段开始处理到最后")
             print("4. 输入 'all' 处理所有段落")
             print("5. 输入 'q' 取消处理")
-            
+
             while True:
                 choice = input(f"\n请选择段落范围 (1-{len(segments)}, 或输入其他选项): ").strip().lower()
-                
+
                 # 退出选项
                 if choice == 'q':
                     return None, None
-                
+
                 # 处理所有段落
                 if choice == 'all':
                     return 0, len(segments) - 1
-                
+
                 # 处理从某段开始到结束的情况（如：5+）
                 if choice.endswith('+'):
                     try:
@@ -792,14 +792,14 @@ class RunwareImageGenerator:
                             print(f"段落编号超出范围，请输入 1-{len(segments)} 之间的数字")
                     except ValueError:
                         print("格式错误，请使用 '数字+' 格式，如：5+")
-                
+
                 # 处理范围选择（如：3-8）
                 elif '-' in choice:
                     try:
                         start_part, end_part = choice.split('-')
                         start_num = int(start_part.strip())
                         end_num = int(end_part.strip())
-                        
+
                         # 验证范围
                         if 1 <= start_num <= len(segments) and 1 <= end_num <= len(segments):
                             if start_num <= end_num:
@@ -811,7 +811,7 @@ class RunwareImageGenerator:
                             print(f"段落编号超出范围，请输入 1-{len(segments)} 之间的数字")
                     except ValueError:
                         print("格式错误，请使用 '开始-结束' 格式，如：3-8")
-                
+
                 # 处理单个段落选择
                 else:
                     try:
@@ -823,7 +823,7 @@ class RunwareImageGenerator:
                             print(f"段落编号超出范围，请输入 1-{len(segments)} 之间的数字")
                     except ValueError:
                         print("请输入有效的数字")
-                        
+
         except Exception as e:
             self.log_message(f"选择段落范围时出错: {str(e)}", "ERROR")
             return None, None
